@@ -8,6 +8,8 @@ if (empty($_SESSION['logged_in']) || $_SESSION['logged_in'] !== true) {
 
 $namaUser  = $_SESSION['nama'] ?? 'M. Fadly Rachman';
 $emailUser = $_SESSION['email'] ?? 'rachmanfadly2006@gmail.com';
+$activePage = 'overview';
+$basePath   = '../';
 ?>
 <!DOCTYPE html>
 <html lang="id">
@@ -22,53 +24,9 @@ $emailUser = $_SESSION['email'] ?? 'rachmanfadly2006@gmail.com';
 </head>
 <body class="dashboard-body">
     <div class="dashboard-layout">
-        <!-- Sidebar Collapsible -->
-        <aside class="sidebar">
-            <div class="sidebar-header">
-                <span class="sidebar-badge">FR</span>
-                <span class="sidebar-title">Collapsible</span>
-            </div>
+        
+        <?php include __DIR__ . '/../includes/sidebar.php'; ?>
 
-            <nav class="sidebar-nav">
-                <!-- Grup 1: Home (terbuka awal) -->
-                <div class="menu-group open">
-                    <button type="button" class="menu-toggle" aria-expanded="true">
-                        <span class="chevron">&#9662;</span>
-                        <span>Home</span>
-                    </button>
-                    <ul class="submenu">
-                        <li><a href="dashboard.php" class="active">Overview</a></li>
-                        <li><a href="../index.html">Halaman Utama</a></li>
-                    </ul>
-                </div>
-
-                <!-- Grup 2: Kelola Data (3 Modul CRUD) -->
-                <div class="menu-group open">
-                    <button type="button" class="menu-toggle" aria-expanded="true">
-                        <span class="chevron">&#9662;</span>
-                        <span>Kelola Data</span>
-                    </button>
-                    <ul class="submenu">
-                        <li><a href="../module/artikel/index.php">Artikel</a></li>
-                        <li><a href="../module/buku/index.php">Buku</a></li>
-                        <li><a href="../module/makanan/index.php">Makanan</a></li>
-                    </ul>
-                </div>
-
-                <!-- Grup 3: Account -->
-                <div class="menu-group">
-                    <button type="button" class="menu-toggle" aria-expanded="false">
-                        <span class="chevron">&#9662;</span>
-                        <span>Account</span>
-                    </button>
-                    <ul class="submenu">
-                        <li><a href="../auth/logout.php">Logout</a></li>
-                    </ul>
-                </div>
-            </nav>
-        </aside>
-
-        <!-- Konten Utama -->
         <div class="dashboard-main">
             <header class="dash-topbar">
                 <div>
@@ -81,15 +39,15 @@ $emailUser = $_SESSION['email'] ?? 'rachmanfadly2006@gmail.com';
             <main class="dash-content">
                 <section class="gradient-box" style="margin-bottom: 28px;">
                     <div class="box-content">
-                        <p>Gunakan menu <strong>Kelola Data</strong> di sidebar sebelah kiri untuk masuk ke modul <strong>Artikel</strong>, <strong>Buku</strong>, dan <strong>Makanan</strong>.</p>
+                        <p>Gunakan menu <strong>Kelola Data</strong> di sidebar sebelah kiri untuk masuk ke modul <strong>Musik</strong>, <strong>Buku</strong>, dan <strong>Makanan</strong>.</p>
                     </div>
                 </section>
 
                 <div class="card-grid">
-                    <a href="../module/artikel/index.php" class="web-card spotify-theme">
+                    <a href="../module/musik/index.php" class="web-card spotify-theme">
                         <div class="card-badge">CRUD</div>
-                        <h3>Artikel</h3>
-                        <p>Tambah, lihat, edit, dan hapus data artikel.</p>
+                        <h3>Musik</h3>
+                        <p>Tambah, lihat, edit, dan hapus data musik.</p>
                         <span class="card-link">Buka Modul &rarr;</span>
                     </a>
 
