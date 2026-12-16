@@ -31,7 +31,7 @@ $basePath   = '../';
             <header class="dash-topbar">
                 <div>
                     <h1>Dashboard</h1>
-                    <p>Login sebagai <strong><?= htmlspecialchars($namaUser, ENT_QUOTES, 'UTF-8'); ?></strong> (<?= htmlspecialchars($emailUser, ENT_QUOTES, 'UTF-8'); ?>)</p>
+                    <p>Berhasil login sebagai <strong><?= htmlspecialchars($namaUser, ENT_QUOTES, 'UTF-8'); ?></strong> (<?= htmlspecialchars($emailUser, ENT_QUOTES, 'UTF-8'); ?>)</p>
                 </div>
                 <a href="../auth/logout.php" class="btn-dash-logout">Logout</a>
             </header>
@@ -39,7 +39,7 @@ $basePath   = '../';
             <main class="dash-content">
                 <section class="gradient-box" style="margin-bottom: 28px;">
                     <div class="box-content">
-                        <p>Gunakan menu <strong>Kelola Data</strong> di sidebar sebelah kiri untuk masuk ke modul <strong>Musik</strong>, <strong>Buku</strong>, dan <strong>Makanan</strong>.</p>
+                        <p>Gunakan menu <strong>Kelola Data</strong> di sidebar sebelah kiri untuk masuk ke dalam menu crud <strong>Musik</strong>, <strong>Buku</strong>, dan <strong>Makanan</strong>.</p>
                     </div>
                 </section>
 
